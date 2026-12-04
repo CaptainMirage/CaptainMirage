@@ -17,7 +17,7 @@ Be sure to swing by my [Dev YouTube Channel](https://www.youtube.com/@CaptainMir
 <img width="650" alt="banner-line-ghdark" src="https://github.com/user-attachments/assets/c0f4eafa-e390-4a56-9895-2ddac662d40f#gh-dark-mode-only" />
 <img width="650" alt="banner-line-ghlight" src="https://github.com/user-attachments/assets/c5b6726e-1caf-4a05-ad28-fdd6a080e2ce#gh-light-mode-only" />
 
-Reach out to me at `captainmirage` on discord if you have any questions or just want to chat. I'm always here for my fellow fans!
+Reach out to me at [captainmirage](https://discord.com/users/627924818037309470) on discord if you have any questions or just want to chat. I'm always here for my fellow fans!
 
 <sup>just say you're from github in your request so i know you're the real deal and not a decoy. i've got enough of those running around already. one more and i'll need a bigger stage.</sup>
 
